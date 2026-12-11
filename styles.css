@@ -105,128 +105,60 @@
 .business-note{margin:8px 0 0;color:var(--muted);font-size:11px;line-height:1.6}
 @media(max-width:700px){.business-intro{padding:20px 0}.business-intro-top{display:block}.business-intro h2{font-size:19px}.business-intro-top p{font-size:13px}.business-intro-top .button{margin-top:10px}.business-work-head{margin-top:13px}.business-works{grid-template-columns:1fr;gap:6px}.business-works a{padding:8px 11px}.business-works strong{font-size:14px}.business-works span{font-size:11px}.business-note{font-size:10px}}
 
-.black-friday {
-  --sale-gold: #efd49a;
-  --sale-line: #5f5140;
-  padding: clamp(20px, 3vw, 36px);
+.seasonal-feature {
   margin-bottom: 16px;
-  border: 1px solid var(--sale-line);
+  padding: clamp(19px, 3vw, 36px);
+  border: 1px solid #d8e3e9;
   border-radius: 6px;
-  background: #171514;
-  color: #f6f0e5;
+  background: #edf3f6;
 }
-.black-friday-main {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
-  align-items: center;
-  gap: clamp(20px, 3vw, 36px);
+.seasonal-intro {
+  max-width: 56rem;
+  margin-bottom: 22px;
 }
-.black-friday h2 {
-  margin: 0 0 14px;
-  color: var(--sale-gold);
-  font: 500 clamp(23px, 3vw, 36px)/1.35 var(--serif);
-  overflow-wrap: anywhere;
+.seasonal-intro h2 {
+  margin: 0 0 10px;
+  font: 500 clamp(24px, 3vw, 32px)/1.5 var(--serif);
 }
-.black-friday-dates {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 5px 14px;
-  list-style: none;
-  margin: 0 0 16px;
-  padding: 0;
-  font-size: 13px;
-}
-.black-friday-dates strong {
-  margin-right: .35em;
-  color: var(--sale-gold);
-}
-.black-friday-intro p {
-  margin: 0 0 6px;
+.seasonal-intro p {
+  margin: 4px 0 0;
+  color: var(--muted);
   font-size: 14px;
 }
-.black-friday p.black-friday-quote {
-  margin: 14px 0 0;
-  padding-left: 12px;
-  border-left: 2px solid #c36762;
-  color: var(--sale-gold);
+.seasonal-intro .seasonal-lead {
+  color: var(--ink);
+  font-size: 16px;
   font-weight: 700;
 }
-.black-friday-banner,
-.black-friday-card > a {
-  display: block;
-  height: 100%;
-  overflow: hidden;
-  border: 1px solid var(--sale-line);
-  border-radius: 5px;
-  color: inherit;
-}
-.black-friday-banner {
-  height: auto;
-  background: #713039;
-}
-.black-friday-banner:hover,
-.black-friday-card > a:hover {
-  border-color: var(--sale-gold);
-  color: inherit;
-}
-.black-friday a:focus-visible {
-  outline-color: var(--sale-gold);
-}
-.black-friday-banner img {
-  width: 100%;
-  height: auto;
-}
-.black-friday-banner-caption {
-  display: grid;
-  gap: 2px;
-  padding: 10px 16px;
-  font-size: 13px;
-}
-.black-friday-banner-caption strong {
-  font-size: 15px;
-}
-.black-friday-guides {
+.seasonal-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
-  margin-top: 22px;
+  gap: 16px;
 }
-.black-friday-card > a {
-  background: #24201d;
-}
-.black-friday-card img {
-  width: 100%;
-  height: auto;
+.seasonal-grid .site-card-media {
   aspect-ratio: 16 / 9;
-  object-fit: contain;
-  background: #171514;
+  background: #e4edf2;
 }
-.black-friday-card-copy {
-  padding: 12px 15px 14px;
+.seasonal-grid .site-card-body {
+  padding: 16px 17px 18px;
 }
-.black-friday-source,
-.black-friday-card h3 [aria-hidden="true"] {
-  color: var(--sale-gold);
-}
-.black-friday-count {
-  white-space: nowrap;
-}
-.black-friday-source {
+.seasonal-topic {
+  color: var(--blue);
   font-size: 12px;
+  font-weight: 700;
 }
-.black-friday-card h3 {
-  margin: 2px 0 5px;
-  font: 500 17px/1.5 var(--serif);
+.seasonal-grid .site-card h3 {
+  font-size: clamp(17px, 1.75vw, 20px);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
 }
-.black-friday-card p,
-.black-friday-note {
-  margin: 0;
-  color: #e1d8cd;
-  font-size: 13px;
-  line-height: 1.65;
-}
-.black-friday-note {
-  margin-top: 16px;
+@media (max-width: 700px) {
+  .seasonal-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .seasonal-grid .site-card h3 {
+    font-size: 19px;
+  }
 }
 
 .business-case-heading {
@@ -289,16 +221,9 @@
   gap: 6px;
 }
 @media (max-width: 700px) {
-  .black-friday-main,
-  .black-friday-guides,
   .business-case {
     grid-template-columns: minmax(0, 1fr);
-  }
-  .black-friday,
-  .business-case {
     padding: 14px;
-  }
-  .business-case {
     gap: 12px;
   }
 }
